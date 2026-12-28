@@ -16,9 +16,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/pion/dtls/v2"
 	"github.com/pion/transport/v2"
 	"github.com/pion/transport/v2/stdnet"
+	"github.com/viamrobotics/dtls/v2"
 )
 
 // ErrUnsupportedURI is an error thrown if the user passes an unsupported STUN or TURN URI
